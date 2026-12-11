@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TallySky — Privacy Policy</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1f2e; --muted: #5b5f78; --accent: #565a8f; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1b1e36; --fg: #eceaf4; --muted: #b3b1c9; --accent: #c9c6f2; } }
+  body { background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 32px 16px 64px; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-weight: 300; font-size: 2rem; margin-bottom: 0; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>TallySky — Privacy Policy</h1>
+<p class="muted">Effective December 8, 2026</p>
+
+<p>TallySky (“the app”) is a free, non-commercial weather app published by TallyNorth Inc. This policy explains what information the app uses and where it goes. In short: TallySky has no accounts, no ads, no analytics, no crash-reporting SDKs, and no servers of its own. It never sells or shares your personal information.</p>
+
+<h2>Location</h2>
+<p>If you allow location access, TallySky reads your device’s location only while the app is open (never in the background) to show the weather where you are:</p>
+<ul>
+  <li><strong>In Canada:</strong> Your coordinates are matched on-device against a bundled list of 844 Environment and Climate Change Canada (ECCC) forecast sites. Requests to ECCC use the matched public forecast site’s coordinates.</li>
+  <li><strong>Worldwide &amp; supplemental layers:</strong> TallySky requests global forecasts, multi-model consensus, air quality, official alerts, and map overlays directly over HTTPS using city or viewport coordinates, without any user ID, device identifier, or account token.</li>
+  <li><strong>City naming:</strong> To display your neighbourhood or city name from GPS, TallySky uses your phone’s built-in platform geocoder (Apple CoreLocation on iOS; Android Geocoder / Google Play services on Android) under your platform’s privacy terms. TallySky does not log or transmit that result to any developer server.</li>
+</ul>
+<p>Location access is completely optional. You can decline it or revoke it at any time in your device settings and still search and save cities worldwide by name.</p>
+
+<h2>Information stored on your device</h2>
+<p>Your saved cities, cached forecasts (so the app opens immediately), and in-app preferences (units, 24-hour clock, sky motion) are stored only on your device. They are never uploaded. Uninstalling the app or clearing its storage removes them permanently.</p>
+
+<h2>Open weather &amp; map data sources</h2>
+<p>TallySky connects directly from your device over HTTPS to independent public meteorological and mapping services. Like any web server, those services receive your device’s IP address and the requested forecast or map coordinates:</p>
+<ul>
+  <li><strong>Environment and Climate Change Canada (ECCC) MSC GeoMet</strong> (<a href="https://api.weather.gc.ca">api.weather.gc.ca</a>, <a href="https://geo.weather.gc.ca">geo.weather.gc.ca</a>) — Canadian observations, alerts, AQHI, 1 km radar, cloud cover &amp; rain-cloud models, and FireWork wildfire smoke (<a href="https://www.canada.ca/en/transparency/privacy.html">Government of Canada privacy notice</a>).</li>
+  <li><strong>Open-Meteo</strong> (<a href="https://open-meteo.com">open-meteo.com</a>) — Global forecasts, 90-minute precipitation nowcasts, 4-agency multi-model consensus, CAMS air quality, and city search.</li>
+  <li><strong>NOAA / National Weather Service &amp; Space Weather Prediction Center</strong> (<a href="https://api.weather.gov">api.weather.gov</a>, <a href="https://services.swpc.noaa.gov">services.swpc.noaa.gov</a>) — Official US weather alerts and planetary Kp aurora forecasts.</li>
+  <li><strong>Iowa Environmental Mesonet (IEM)</strong> (<a href="https://mesonet.agron.iastate.edu">mesonet.agron.iastate.edu</a>) — US NEXRAD composite radar tiles.</li>
+  <li><strong>Esri ArcGIS Online</strong> (<a href="https://server.arcgisonline.com">server.arcgisonline.com</a>) — Public map canvas basemap tiles.</li>
+</ul>
+<p>TallySky is an independent app and is not affiliated with, endorsed by, or operated by the Government of Canada, Environment and Climate Change Canada, NOAA, or the National Weather Service.</p>
+
+<h2>What TallySky does not do</h2>
+<ul>
+  <li>No account, sign-in, or collection of your name, email, phone number, or contacts.</li>
+  <li>No advertising, ad networks, cross-app tracking, analytics, or third-party telemetry SDKs.</li>
+  <li>No background location tracking.</li>
+  <li>No sale or sharing of personal information with anyone.</li>
+</ul>
+
+<h2>Children</h2>
+<p>TallySky is not directed at children under 13 and does not knowingly collect personal information from anyone.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be posted at this address with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:tallysky@tallynorth.com">tallysky@tallynorth.com</a></p>
+</main>
+</body>
+</html>
